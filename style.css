@@ -17,6 +17,9 @@ body {
     color: #1a1a1a;
     padding: 10px;
 }
+.signup{
+    font-size: 9px;
+}
 
 #errorMeg p{
   color: red;
