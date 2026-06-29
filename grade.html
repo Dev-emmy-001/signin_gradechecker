@@ -121,6 +121,10 @@
             align-items: center;
             justify-content: center;
         }
+        #errormeg p {
+            color: red;
+            font-size: 9px;
+        }
 
         #resultGrade {
             font-size: 25px;
@@ -146,6 +150,7 @@
         <input type="number" id="studentId"><br><br>
         <label for="">CGPA score (0-5.0) </label><br><br>
         <input type="number" id="cgpaScore"> <br><br>
+        <div id="errormeg"></div>
         <button onclick="gradingSystem ()">Calculate Grade</button><br><br>
         <div class="result-div">
             <h2 id="resultGrade"></h2>

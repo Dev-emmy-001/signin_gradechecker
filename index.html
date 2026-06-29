@@ -38,12 +38,12 @@
                 <p>Sign in with your credentials to continue</p>
             </div>
 
-            <form action="grade.html"  id="loginForm">
+            <div   id="loginForm">
                 <div class="form-group">
                     <label for="email">Email or Matric Number</label>
                     <input 
                         type="text" 
-                        id="email" 
+                        id="emailLog" 
                         name="email"
                         placeholder="your.email@student.university.edu"
                         required
@@ -55,7 +55,7 @@
                     <div class="input-wrapper">
                         <input 
                             type="password" 
-                            id="password" 
+                            id="passwordLog" 
                             name="password"
                             placeholder="Enter your password"
                             required
@@ -72,7 +72,9 @@
                     <a href="#" class="forgot-password">Forgot password?</a>
                 </div>
 
-                <button type="submit" class="sign-in-btn">Sign In</button>
+                 <div id="errorMeg"></div>
+
+                <button type="submit" onclick="signIn ()" class="sign-in-btn">Sign In</button>
 
                 <div class="divider">
                     <span>or continue with</span>
@@ -91,7 +93,7 @@
                     By signing in, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>. 
                     Contact <a href="#">IT Support</a> for access issues.
                 </div>
-            </form>
+            </div>
         </div>
     </div>
 
